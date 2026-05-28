@@ -1,0 +1,192 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  background: #eef9fd; 
+  color: #333;
+}
+
+.header {
+  background: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 25px 20px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.header p {
+  margin: 5px 0 0 0;
+  opacity: 0.8;
+  font-size: 14px;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Individual Content Blocks */
+.balance-card,
+.form-section,
+.list-section,
+.summary-section {
+  background: white;
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-sizing: border-box;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); 
+}
+
+h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: #2c3e50;
+  border-bottom: 2px solid #f0f3f5;
+  padding-bottom: 8px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  font-weight: 600;
+  font-size: 14px;
+  color: #555;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #3498db;
+}
+
+/* Base Primary Button for Form Submission Only */
+button[type="submit"] {
+  padding: 12px;
+  background: #27ae60;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  width: 100%;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 5px;
+  transition: background 0.2s;
+}
+
+button[type="submit"]:hover {
+  background: #219150;
+}
+
+/* Hide input up/down arrows (spinners) cleanly */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type=number] {
+  -moz-appearance: textfield;
+}
+
+/* Dynamic List & Action Card Container Setup */
+#transaction-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#transaction-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  margin-bottom: 10px;
+  background: #fdfdfd;
+  border: 1px solid #eaedf0;
+  border-radius: 8px;
+  transition: transform 0.1s;
+}
+
+#transaction-list li:hover {
+  background: #f7fafc;
+}
+
+/* Inner Text Grouping details */
+#transaction-list li div:first-child {
+  line-height: 1.5;
+}
+
+.tag {
+  background: #e1f5fe;
+  color: #0288d1;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-left: 5px;
+  display: inline-block;
+}
+
+/* Color codes for text states */
+.income {
+  color: #27ae60;
+  font-weight: bold;
+}
+
+.expense {
+  color: #e74c3c;
+  font-weight: bold;
+}
+
+/* Mini Control Buttons Overrides */
+.edit-btn, .delete-btn {
+  width: auto !important;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-left: 5px;
+  display: inline-block;
+  transition: opacity 0.2s;
+}
+
+.edit-btn {
+  background: #34495e;
+  color: white;
+}
+
+.delete-btn {
+  background: #e74c3c;
+  color: white;
+}
+
+.edit-btn:hover, .delete-btn:hover {
+  opacity: 0.85;
+}
+
+/* Fallback Utility Error Message styling if triggered */
+.error {
+  color: #e74c3c;
+  font-size: 12px;
+  margin-top: 4px;
+}

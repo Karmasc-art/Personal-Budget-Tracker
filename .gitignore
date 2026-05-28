@@ -1,0 +1,9 @@
+# Ignore the environment variables file (Crucial for security)
+.env
+
+# Ignore the massive folder where npm downloads external packages
+node_modules/
+
+# Ignore local SQLite database files so you don't overwrite your data or your instructor's data
+*.db
+*.sqlite3
